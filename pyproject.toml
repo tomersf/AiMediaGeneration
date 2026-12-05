@@ -1,0 +1,12 @@
+[project]
+name = "aimediageneration"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "tomershafir", email = "Tomer.Shafir@abra.co.il" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "ipython>=9.19.1",
+]

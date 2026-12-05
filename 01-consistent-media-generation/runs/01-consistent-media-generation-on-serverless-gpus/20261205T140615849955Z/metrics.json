@@ -1,0 +1,103 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "gpu": "L40S",
+  "run_mode": "Endpoint",
+  "startup_s": 48.1,
+  "ready_s": 1.9209118748549372,
+  "latency_s": [
+    5.069618957815692,
+    3.9538759579882026,
+    3.926864332985133,
+    4.177129083080217,
+    6.507341166958213,
+    4.430889084003866,
+    5.732526042032987,
+    5.065649125026539,
+    2.9409927499946207,
+    2.5172910830006003
+  ],
+  "median_s": 4.3040090835420415,
+  "price_per_hour": 0.81,
+  "cost": {
+    "marginal_compute_usd": 0.0009684020437969594,
+    "fixed_run_usd": 0.011254705171842362,
+    "projected_compute_usd_per_asset": {
+      "1": 0.012223107215639321,
+      "10": 0.0020938725609811956,
+      "1000": 0.0009796567489688017
+    },
+    "breakeven_assets": null
+  },
+  "assets": [
+    {
+      "file": "card-00.png",
+      "bytes": 363948,
+      "sha256": "bde39253db3f4db880d26cbcb599426a6778ab4d39298ee7ee72d74b474084d0",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, sitting on snow, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 7
+    },
+    {
+      "file": "card-01.png",
+      "bytes": 425498,
+      "sha256": "d1e33e4b1e50479adeaf004a82592e291b8546c17951750ecd0ab5fffd8e9e9a",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, sleeping curled up, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 8
+    },
+    {
+      "file": "card-02.png",
+      "bytes": 381232,
+      "sha256": "97014c53e50386757d85e3c105937e9ec73c2a9a1e0c06b85395dce21b0a3023",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, opening a present, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 9
+    },
+    {
+      "file": "card-03.png",
+      "bytes": 432843,
+      "sha256": "1f8a20295a53776a151535e95a3ab32a5171e0423fd44d60ef74e12220fe5804",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, catching snowflakes, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 10
+    },
+    {
+      "file": "card-04.png",
+      "bytes": 423108,
+      "sha256": "500806e3f2065733662a3d46d41beb41917dfe630d3f20bb69773c1c8029884d",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, wearing a red scarf, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 11
+    },
+    {
+      "file": "card-05.png",
+      "bytes": 446437,
+      "sha256": "6ea7f2abe4cbae2958fe7d945ede52b24d3cf2d9ae1ca5c77579fe6ffbcea201",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, decorating a small tree, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 12
+    },
+    {
+      "file": "card-06.png",
+      "bytes": 395704,
+      "sha256": "c422d827306d511ee987f4b8ef10c888460a454064ad67eecc935b3e5c5257d2",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, sitting on a wooden sled, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 13
+    },
+    {
+      "file": "card-07.png",
+      "bytes": 428277,
+      "sha256": "10a2df616947467fed18135ef8e2819d5a77c4abf5f7fc7b5128c283a0a34b1d",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, looking up at a shooting star, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 14
+    },
+    {
+      "file": "card-08.png",
+      "bytes": 388761,
+      "sha256": "260e2acfcf9a77074a76c56954e523c3c42e5e4fcbcbe3a95c751204572094e7",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, next to a snowman, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 15
+    },
+    {
+      "file": "card-09.png",
+      "bytes": 345167,
+      "sha256": "3d4a911861f9b2e71482243df7e65fb4a5bb2b9929e350db8dc12c0e3e7bdd32",
+      "prompt": "A storybook illustration of a fluffy white cream pomeranian dog with its tongue out, peeking out of a gift box, on snow under a starry night sky, warm colors, no people, no text",
+      "seed": 16
+    }
+  ]
+}
